@@ -1,0 +1,25 @@
+{
+  "name": "gohugo-theme-ananke.wiki",
+  "version": "0.0.1",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theNewDynamic/gohugo-theme-ananke.wiki.git"
+  },
+  "keywords": [],
+  "author": "Patrick Kollitsch <patrick@davids-neighbour.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/theNewDynamic/gohugo-theme-ananke.wiki/issues"
+  },
+  "homepage": "https://github.com/theNewDynamic/gohugo-theme-ananke.wiki#readme",
+  "dependencies": {
+    "@davidsneighbour/markdownlint-config": "2025.0.1",
+    "@davidsneighbour/remark-config": "2025.0.1"
+  }
+}
