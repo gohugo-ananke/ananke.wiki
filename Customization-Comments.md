@@ -20,4 +20,4 @@ commentoEnable = true
 # commentoPath = "https://commento.io/YOURPATH" 
 ```
 
-By default it uses the public Commento instance at `https://commento.io`. If you are using a self-hosted version of Commento, uncomment the `commentoPath` line and set it to your Commento instance URL.
+By default it uses the public Commento instance at `https://commento.io`. If you are using a [self-hosted version of Commento](https://docs.commento.io/installation/self-hosting/), uncomment the `commentoPath` line and set it to your Commento instance URL.
