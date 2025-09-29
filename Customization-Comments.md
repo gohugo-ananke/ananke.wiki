@@ -1,20 +1,23 @@
-> [!NOTE]
-> Work in progress. The information on this page is a copy paste result from old notes and documentation. Needs rewrite.
+Ananke currently supports two commenting systems: Disqus and [Commento](https://commento.io/).
 
-## Add comments
+## Disqus
 
-To enable comments, add following to your config file:
+Using [Disqus](https://disqus.com/) as a comment system for your website is an internal feature of Hugo. For more information see the official [Hugo documentation](http://gohugo.io/content-management/comments/). 
 
-* DISQUS:
+```toml
+[services.disqus]
+shortname = 'YOURSHORTNAME'
+```
 
-  ```toml
-  [services.disqus]
-    shortname = 'YOURSHORTNAME'
-  ```
+Note that the setup for Disqus is _NOT_ done inside of the `params` section, but with in the `services` section of your config file. To turn off Disqus, remove, or comment out the preceding lines.
 
-* COMMENTO:
+## Commento.io
 
-  ```toml
-  [params]
-    commentoEnable = true
-  ```
+```toml
+[params]
+commentoEnable = true
+# if you use a selfhosted version of commento, uncomment the next line and set your path
+# commentoPath = "https://commento.io/YOURPATH" 
+```
+
+By default it uses the public Commento instance at `https://commento.io`. If you are using a self-hosted version of Commento, uncomment the `commentoPath` line and set it to your Commento instance URL.
