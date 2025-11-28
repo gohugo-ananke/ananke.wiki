@@ -6,6 +6,10 @@ Ananke can be installed in two possible ways.
 * [as a GoHugo Module (recommended)](Installation-as-GoHugo-Module)
 * [as a Git Submodule (legacy method)](Installation-as-Git-Submodule)
 
+## First Steps
+
+* [Getting Started](Getting-Started)
+
 ## Configuration
 
 After installing the theme successfully it requires a few more steps to get details configured.
